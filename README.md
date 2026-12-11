@@ -28,6 +28,7 @@ Validate the HTML code.
 Publish the website in the given URL.
 
 ## PROGRAM:
+```
 
 administration.html
 
@@ -818,7 +819,7 @@ body {
     }
 }
 
-
+```
 
 ## OUTPUT:
 ![alt text](_C__Users_acer_Desktop_Web%20Exp%205_restweb_restaurant_index.html.png)
