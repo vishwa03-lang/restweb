@@ -1,5 +1,5 @@
-# Ex.07 Restaurant Website
-## Date:
+# Ex.05 Restaurant Website
+## Date: 23/11/2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -822,13 +822,13 @@ body {
 ```
 
 ## OUTPUT:
-![alt text](_C__Users_acer_Desktop_Web%20Exp%205_restweb_restaurant_index.html.png)
+<img width="1208" height="1800" alt="_C__Users_acer_Desktop_Web%20Exp%205_restweb_restaurant_index html" src="https://github.com/user-attachments/assets/102c8fd0-fa38-4ecd-81e7-ddfa8d425ef1" />
 
-![alt text](_C__Users_acer_Desktop_Web%20Exp%205_restweb_restaurant_menu.html.png)
+<img width="1208" height="2439" alt="_C__Users_acer_Desktop_Web%20Exp%205_restweb_restaurant_menu html" src="https://github.com/user-attachments/assets/33da0c1b-a486-4453-ad34-69102c287357" />
 
-![alt text](_C__Users_acer_Desktop_Web%20Exp%205_restweb_restaurant_administration.html.png)
+<img width="1208" height="1565" alt="_C__Users_acer_Desktop_Web%20Exp%205_restweb_restaurant_administration html" src="https://github.com/user-attachments/assets/6bdaf2d1-8312-4a82-8917-3a5fc50ff4f8" />
 
-![alt text](_C__Users_acer_Desktop_Web%20Exp%205_restweb_restaurant_contact.html.png)
+<img width="1208" height="1260" alt="_C__Users_acer_Desktop_Web%20Exp%205_restweb_restaurant_contact html" src="https://github.com/user-attachments/assets/f2ef188d-950d-43a4-9f95-c0b75bf4c432" />
 
 
 ## RESULT:
